@@ -1,0 +1,228 @@
+:root {
+    /* ===== COLOR SYSTEM (EASY TO CHANGE) ===== */
+    --bg-color: #0f0f10;
+    --card-bg: #161618;
+    --primary-accent: #d4af37;      /* Luxury Gold */
+    --accent-soft: #b8962e;
+    --text-primary: #ffffff;
+    --text-secondary: #b8b8b8;
+    --text-muted: #777;
+    --border-color: #2a2a2d;
+    --input-border: #333;
+    --hover-bg: #1c1c1f;
+    --selection-bg: #d4af37;
+    --selection-text: #000000;
+}
+
+/* ===== BODY ===== */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-primary);
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* ===== CONTAINER ===== */
+.luxury-container {
+    max-width: 500px;
+    margin: auto;
+    padding: 50px 30px;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+}
+
+/* ===== LOGO ===== */
+.logo-wrap {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.logo-wrap img {
+    max-width: 160px;
+    filter: brightness(0.9);
+}
+
+/* ===== HEADINGS ===== */
+h1 {
+    font-family: 'Playfair Display', serif;
+    text-align: center;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+    color: var(--text-primary);
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 11px;
+    color: var(--text-muted);
+    letter-spacing: 4px;
+    margin-bottom: 45px;
+}
+
+/* ===== INPUT GROUP ===== */
+.input-group {
+    margin-bottom: 30px;
+    border-bottom: 1px solid var(--input-border);
+}
+
+.input-group label,
+.selection-section label {
+    display: block;
+    font-size: 10px;
+    font-weight: 600;
+    color: var(--primary-accent);
+    margin-bottom: 12px;
+    letter-spacing: 1px;
+}
+
+.input-group input,
+.input-group textarea {
+    width: 100%;
+    border: none;
+    background: transparent;
+    padding: 12px 0;
+    font-size: 15px;
+    color: var(--text-primary);
+    outline: none;
+}
+
+.input-group textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.input-group input::placeholder,
+textarea::placeholder {
+    color: var(--text-muted);
+}
+
+/* ===== GRID LAYOUT ===== */
+.grid-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.grid-layout input[type="radio"] {
+    display: none;
+}
+
+/* ===== SELECTABLE BUTTONS ===== */
+.grid-item {
+    border: 1px solid var(--border-color);
+    padding: 16px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+    background: transparent;
+    color: var(--text-secondary);
+    letter-spacing: 1px;
+}
+
+.grid-item:hover {
+    background: var(--hover-bg);
+    border-color: var(--primary-accent);
+    color: var(--primary-accent);
+}
+
+/* ===== ACTIVE RADIO STYLE ===== */
+.grid-layout input:checked + .grid-item {
+    background: var(--selection-bg);
+    color: var(--selection-text);
+    border-color: var(--selection-bg);
+}
+
+/* ===== DATE PICKER DARK FIX ===== */
+input[type="date"] {
+    color-scheme: dark;
+}
+
+/* Flatpickr Dark Enhancement */
+.flatpickr-calendar {
+    background: #1b1b1d !important;
+    border: 1px solid var(--border-color);
+}
+
+.flatpickr-day.selected {
+    background: var(--primary-accent) !important;
+    border-color: var(--primary-accent) !important;
+}
+
+/* ===== FILE INPUT ===== */
+.luxury-file-input {
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+/* ===== BUTTON ===== */
+.submit-btn {
+    width: 100%;
+    padding: 20px;
+    background-color: var(--primary-accent);
+    color: #000;
+    border: none;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.4s ease;
+    margin-top: 30px;
+}
+
+.submit-btn:hover {
+    background-color: var(--accent-soft);
+    letter-spacing: 5px;
+}
+/* ===== FLATPICKR DARK LUXURY ===== */
+
+.flatpickr-calendar {
+    background: #161618 !important;
+    border: 1px solid #2a2a2d;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+}
+/* Fix Month & Year dropdown background */
+.flatpickr-calendar select {
+    background-color: #161618 !important;
+    color: #ffffff !important;
+    border: 1px solid #2a2a2d !important;
+}
+
+/* Fix dropdown options */
+.flatpickr-calendar option {
+    background-color: #161618;
+    color: #ffffff;
+}
+.flatpickr-months {
+    background: #161618;
+}
+
+.flatpickr-current-month,
+.flatpickr-weekday {
+    color: #d4af37 !important;
+}
+
+.flatpickr-day {
+    color: #ffffff;
+}
+
+.flatpickr-day:hover {
+    background: #1c1c1f;
+}
+
+.flatpickr-day.selected {
+    background: #d4af37 !important;
+    border-color: #d4af37 !important;
+    color: #000;
+}
+
+.flatpickr-day.today {
+    border-color: #d4af37;
+}
